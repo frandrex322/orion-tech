@@ -1,0 +1,12 @@
+# Ignorar videos pesados y recursos antiguos no utilizados en la web ligera
+*.webm
+*.mp4
+videos_instagram/
+reel_instagram.html
+assets/
+
+# Archivos de sistema / herramientas
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+node_modules/

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORION TECH — Estudio Tecnológico · Diseño · Desarrollo · Educación · Innovación</title>
+  <meta name="description" content="Transformamos ideas en soluciones digitales y ayudamos a formar a las personas que construirán la tecnología del futuro. Orion Development, Design, Academy & Products." />
+  <link rel="icon" type="image/svg+xml" href="logo-orion.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Fondo de líneas de constelación estáticas (0% uso de CPU) -->
+  <svg class="constellation-bg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1">
+      <line x1="980" y1="80" x2="1140" y2="170"/>
+      <line x1="1140" y1="170" x2="1280" y2="110"/>
+      <line x1="1140" y1="170" x2="1090" y2="330"/>
+      <line x1="1090" y1="330" x2="1250" y2="410"/>
+      <line x1="120" y1="640" x2="270" y2="730"/>
+      <line x1="270" y1="730" x2="190" y2="850"/>
+    </g>
+    <circle cx="980" cy="80" r="3.5" fill="#94A3B8" fill-opacity="0.3"/>
+    <circle cx="1140" cy="170" r="4.5" fill="#38BDF8" fill-opacity="0.35"/>
+    <circle cx="1280" cy="110" r="3" fill="#94A3B8" fill-opacity="0.3"/>
+    <circle cx="1090" cy="330" r="4" fill="#1258EB" fill-opacity="0.25"/>
+    <circle cx="270" cy="730" r="4" fill="#38BDF8" fill-opacity="0.3"/>
+  </svg>
+
+  <!-- =====================================================================
+       HEADER LIMPIO Y LIGERO (SIN LOGO REPETIDO EN EL NAV)
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand-wordmark">
+        <span class="brand-title">ORION <span>TECH</span></span>
+        <span class="brand-divider">✦</span>
+        <span class="brand-sub">Estudio Tecnológico</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio">Concepto</a>
+        <a href="#bases">Las 4 Bases</a>
+        <a href="#ecosistema">Enfoque</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#pie-pagina">Info &amp; Redes</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" title="Cambiar modo claro / oscuro" aria-label="Cambiar modo claro u oscuro">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <a href="#contacto" class="btn btn-primary">Hablemos</a>
+        <button id="mobileMenuBtn" class="icon-btn mobile-toggle" type="button" aria-label="Abrir menú">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#inicio">Concepto Central</a>
+      <a href="#bases">Las 4 Bases de Orion Tech</a>
+      <a href="#ecosistema">Nuestro Enfoque</a>
+      <a href="#contacto">Contacto Directo</a>
+      <a href="#pie-pagina">Información Final</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       HERO — CONCEPTO CENTRAL + LOGO ANIMADO ÚNICO
+       ===================================================================== -->
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span>✦</span>
+            <span>ESTUDIO TECNOLÓGICO · DISEÑO · DESARROLLO · EDUCACIÓN · INNOVACIÓN</span>
+          </div>
+
+          <h1>
+            Transformamos ideas en <span class="accent">soluciones digitales</span> y formamos a quienes construirán el futuro.
+          </h1>
+
+          <p class="hero-lead">
+            En <strong>Orion Tech</strong> integramos desarrollo de software, diseño digital, educación tecnológica e innovación en productos propios bajo una estructura clara y enfocada en resultados reales.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#bases" class="btn btn-primary">Explorar las 4 Bases →</a>
+            <a href="#contacto" class="btn btn-outline">Contactar al Estudio</a>
+          </div>
+        </div>
+
+        <!-- Logo Oficial de Orion Tech con Animación Orbital -->
+        <div class="hero-logo-stage" aria-label="Logotipo oficial animado de Orion Tech">
+          <div class="hero-logo-halo"></div>
+          <svg class="animated-orion-logo" viewBox="0 0 120 120" fill="none" role="img" aria-label="Orion Tech Logo Animado">
+            <defs>
+              <linearGradient id="orionBlue" x1="15" y1="100" x2="100" y2="15" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0A4FD5"/>
+                <stop offset="100%" stop-color="#1D6BFF"/>
+              </linearGradient>
+              <linearGradient id="orionCyan" x1="20" y1="20" x2="105" y2="95" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#22C6FF"/>
+                <stop offset="100%" stop-color="#0095EB"/>
+              </linearGradient>
+              <linearGradient id="orionGold" x1="35" y1="78" x2="85" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F59E0B"/>
+                <stop offset="50%" stop-color="#FBBF24"/>
+                <stop offset="100%" stop-color="#F59E0B"/>
+              </linearGradient>
+            </defs>
+
+            <g class="constellation-links" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round">
+              <line x1="33" y1="36" x2="58" y2="22"/>
+              <line x1="33" y1="36" x2="43" y2="73"/>
+              <line x1="43" y1="73" x2="77" y2="45"/>
+              <line x1="77" y1="45" x2="83" y2="75"/>
+              <line x1="43" y1="73" x2="66" y2="92"/>
+            </g>
+
+            <g transform="rotate(-32 60 60)">
+              <ellipse class="orbit-ring-1" cx="60" cy="60" rx="46" ry="24" stroke="url(#orionBlue)" stroke-width="4.5" stroke-linecap="round"/>
+            </g>
+            <g transform="rotate(-62 60 60)">
+              <ellipse class="orbit-ring-2" cx="60" cy="60" rx="47" ry="23" stroke="url(#orionCyan)" stroke-width="4.2" stroke-linecap="round"/>
+            </g>
+            <g transform="rotate(22 60 60)">
+              <ellipse class="orbit-ring-3" cx="60" cy="60" rx="35" ry="20" stroke="url(#orionBlue)" stroke-width="3.6" stroke-opacity="0.9" stroke-linecap="round"/>
+            </g>
+
+            <circle class="orbital-node" cx="58" cy="18" r="5" fill="#18BFFF"/>
+            <circle class="orbital-node delay-1" cx="31" cy="37" r="4.8" fill="#0F58E8"/>
+            <circle class="orbital-node delay-2" cx="24" cy="70" r="4" fill="#18BFFF"/>
+            <circle class="orbital-node delay-1" cx="34" cy="96" r="5.2" fill="#0A4FD5"/>
+            <circle class="orbital-node" cx="67" cy="93" r="4.5" fill="#18BFFF"/>
+            <circle class="orbital-node delay-2" cx="84" cy="76" r="5.2" fill="#0F58E8"/>
+            <circle class="orbital-node delay-1" cx="93" cy="34" r="4.2" fill="#18BFFF"/>
+
+            <path class="belt-star star-1" d="M43 63 C44.2 69.2 45.8 70.8 52 72 C45.8 73.2 44.2 74.8 43 81 C41.8 74.8 40.2 73.2 34 72 C40.2 70.8 41.8 69.2 43 63 Z" fill="url(#orionGold)"/>
+            <path class="belt-star star-2" d="M60 48 C61.5 55.5 63.5 57.5 71 59 C63.5 60.5 61.5 62.5 60 70 C58.5 62.5 56.5 60.5 49 59 C56.5 57.5 58.5 55.5 60 48 Z" fill="url(#orionGold)"/>
+            <path class="belt-star star-3" d="M77 35 C78.2 41.2 79.8 42.8 86 44 C79.8 45.2 78.2 46.8 77 53 C75.8 46.8 74.2 45.2 68 44 C74.2 42.8 75.8 41.2 77 35 Z" fill="url(#orionGold)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ARQUITECTURA DEL ESTUDIO — CINTA CONTINUA ARRASTRABLE + EXPANSIÓN IN-SITU
+         (Sin barras de carga, sin flechas/botones redundantes, sin saltos bruscos)
+         ===================================================================== -->
+    <section id="bases" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Arquitectura del Estudio</span>
+            <h2 class="section-title">Las cuatro bases de Orion Tech</h2>
+            <p class="section-desc">
+              Desliza libremente con el cursor o toca cualquier tarjeta para abrir sus detalles con suavidad.
+            </p>
+          </div>
+          <div class="drag-gesture-hint" aria-hidden="true">
+            <span>⇄</span>
+            <span>Arrastra o haz clic para expandir</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cinta continua fluida de borde a borde -->
+      <div id="streamStage" class="stream-stage" aria-label="Pasarela continua arrastrable de las cuatro bases">
+        <div id="streamTrack" class="stream-track"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN BREVE — CÓMO CONECTAMOS EL ECOSISTEMA
+         ===================================================================== -->
+    <section id="ecosistema" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Visión Integral</span>
+            <h2 class="section-title">Un ecosistema conectado</h2>
+            <p class="section-desc">
+              Nuestras cuatro áreas trabajan unidas para entregar calidad técnica hoy y formar el talento del mañana.
+            </p>
+          </div>
+        </div>
+
+        <div class="flow-grid">
+          <div class="flow-step">
+            <div class="flow-step-num">✦ DISEÑAR</div>
+            <h3>Claridad Visual</h3>
+            <p>Interfaces intuitivas y prototipos antes de escribir código.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">✦ CONSTRUIR</div>
+            <h3>Ingeniería Real</h3>
+            <p>Arquitecturas web, móviles, APIs y automatizaciones sólidas.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">✦ FORMAR</div>
+            <h3>Talento con Práctica</h3>
+            <p>Programación e IA resolviendo retos reales paso a paso.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">✦ INNOVAR</div>
+            <h3>Productos Propios</h3>
+            <p>Herramientas SaaS y soluciones con IA listas para escalar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN DE CONTACTO INSTRUCTIVO E INTELIGENTE (GUÍA SIN TECNICISMOS)
+         ===================================================================== -->
+    <section id="contacto" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Contacto Guiado e Inteligente</span>
+            <h2 class="section-title">¿No sabes exactamente cómo explicar tu idea o tienes una duda?</h2>
+            <p class="section-desc">
+              No te preocupes por los términos técnicos. Elige en 3 toques sencillos cuál es tu situación y armaremos el mensaje claro por ti.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-guide-card">
+          <!-- Columna Izquierda: Guía paso a paso humana e instructiva -->
+          <div>
+            <!-- Paso 1 -->
+            <div class="guide-step guide-step-first">
+              <div class="guide-step-label">
+                <span class="step-num-pill">1</span>
+                <span>¿Cuál de estas frases describe mejor tu caso hoy?</span>
+              </div>
+
+              <div class="intent-grid" role="group" aria-label="Seleccionar situación actual">
+                <button type="button" class="intent-btn selected" data-intent="idea">
+                  <span class="intent-title">💡 Tengo una idea o negocio</span>
+                  <span class="intent-sub">Quiero crear una web, app, sistema o automatizar algo</span>
+                </button>
+
+                <button type="button" class="intent-btn" data-intent="mejorar">
+                  <span class="intent-title">🎨 Quiero diseñar o mejorar algo</span>
+                  <span class="intent-sub">Ver mi idea en pantallas claras o renovar mi web/app</span>
+                </button>
+
+                <button type="button" class="intent-btn" data-intent="aprender">
+                  <span class="intent-title">🎓 Quiero aprender (Academy)</span>
+                  <span class="intent-sub">Programación e IA para niños, jóvenes o adultos</span>
+                </button>
+
+                <button type="button" class="intent-btn" data-intent="productos">
+                  <span class="intent-title">🚀 Busco una herramienta o IA</span>
+                  <span class="intent-sub">Conocer productos propios y soluciones listas de Orion</span>
+                </button>
+
+                <button type="button" class="intent-btn intent-wide" data-intent="pregunta">
+                  <span class="intent-title">❓ Aún no estoy seguro o solo tengo una pregunta rápida</span>
+                  <span class="intent-sub">Quiero que me orienten paso a paso sobre qué me conviene, tiempos o costos</span>
+                </button>
+              </div>
+
+              <div id="instructiveTip" class="instructive-tip">
+                💡 No necesitas usar términos técnicos: elige qué quieres lograr y nosotros te guiamos para aterrizarlo desde cero.
+              </div>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="guide-step">
+              <div class="guide-step-label">
+                <span class="step-num-pill">2</span>
+                <span>¿Qué te gustaría lograr o saber primero?</span>
+              </div>
+              <div id="goalChipsContainer" class="goal-chips"></div>
+            </div>
+
+            <!-- Paso 3 -->
+            <div class="guide-step">
+              <div class="guide-step-label">
+                <span class="step-num-pill">3</span>
+                <span>Si quieres, agrega tu pregunta o cuéntanos con tus palabras (opcional):</span>
+              </div>
+              <textarea id="guideNoteInput" class="guide-input" rows="2" placeholder="Ej: Tengo un negocio y llevo todo en Excel/WhatsApp, quisiera ordenarlo..."></textarea>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Resumen Inteligente listo para enviar -->
+          <aside class="smart-preview-box" aria-live="polite">
+            <span id="smartRouteBadge" class="smart-route-badge">✦ Área sugerida: 01 · Orion Development</span>
+            <h4 class="smart-preview-title">Así enviaremos tu consulta clara:</h4>
+
+            <div id="smartMessagePreview" class="smart-message-bubble"></div>
+
+            <div class="smart-actions">
+              <a id="contactWhatsappBtn" href="https://wa.me/573148292960" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%;">
+                Enviar por WhatsApp (+57 314 829 2960) →
+              </a>
+              <a id="contactEmailBtn" href="mailto:frankwoker35@gmail.com" class="btn btn-outline" style="width: 100%; font-size: 0.84rem; padding: 0.58rem 1rem;">
+                Enviar por Correo (frankwoker35@gmail.com)
+              </a>
+              <button id="copySmartMsgBtn" type="button" class="btn btn-outline" style="width: 100%; font-size: 0.8rem; padding: 0.5rem 1rem;">
+                Copiar resumen
+              </button>
+            </div>
+
+            <p class="smart-reassurance">
+              ✓ Con esto ya entendemos tu contexto y te respondemos de forma clara y sin compromiso.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER LIMPIO Y DIRECTO (SOLAMENTE LEMA Y CONTACTOS)
+       ===================================================================== -->
+  <footer id="pie-pagina" class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div>
+          <div class="footer-brand-name">
+            ORION <span>TECH</span> <span class="stars">✦✦✦</span>
+          </div>
+          <p class="footer-motto">
+            Transformamos ideas en soluciones digitales y ayudamos a formar a las personas que construirán la tecnología del futuro.
+          </p>
+        </div>
+
+        <div class="footer-contacts" aria-label="Canales de contacto">
+          <a href="https://wa.me/573148292960" target="_blank" rel="noopener" class="footer-contact-link">WhatsApp · +57 314 829 2960</a>
+          <a href="mailto:frankwoker35@gmail.com" class="footer-contact-link">frankwoker35@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Orion Tech.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
